@@ -52,6 +52,9 @@ To restore your settings and calibration from the SD card, go to `Menu/SD Card/I
 * Choose `Import Settings 3` to restore data from `wolf-settings-3.ini`
 * Choose `Import Calibration 3` to restore data from `wolf-calibrations-3.ini`
 
+Here is a demonstration video for settings and calibration file import:
+[![Settings import procedure](http://img.youtube.com/vi/0lu_VnDP87I/0.jpg)](http://www.youtube.com/watch?v=0lu_VnDP87I "Settings import procedure")
+
 ## File Manager
 TODO
 
