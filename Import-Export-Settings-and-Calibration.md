@@ -55,6 +55,9 @@ To restore your settings and calibration from the SD card, go to `Menu/SD Card/I
 Here is a demonstration video for settings and calibration file import:
 [![Settings import procedure](http://img.youtube.com/vi/0lu_VnDP87I/0.jpg)](http://www.youtube.com/watch?v=0lu_VnDP87I "Settings import procedure")
 
+### Default settings and calibration files
+Default settings and calibration files for Zastone ZT7500 Wolf version are available for download [[here|https://www.zastone.com/app/system/entrance.php?m=include&c=access&a=dodown&lang=en&id=181]].
+
 ## File Manager
 TODO
 
