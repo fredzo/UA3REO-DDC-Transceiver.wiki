@@ -8,7 +8,7 @@ The Wolf firmware is separated in 2 files:
 ## Knowing the current firmware version
 To check the SM32 and FPGA version currently installed in your Wolf you need to go in `Menu/System Info`:
 
-![wolf-sys-info](https://github.com/user-attachments/assets/94e9e9d8-6ed3-42d8-8510-7afadef54cc5)
+<img src="https://github.com/user-attachments/assets/94e9e9d8-6ed3-42d8-8510-7afadef54cc5" width=50%>
 
 ## Requirements
 To update the firmware, you will need:
