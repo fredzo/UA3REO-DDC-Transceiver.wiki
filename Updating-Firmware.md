@@ -13,9 +13,9 @@ To check the SM32 and FPGA version currently installed in your Wolf you need to 
 ## Firmware update requirements
 To update the firmware, you will need:
 1. A Micro SD card (32 Gb or less)
-2. A PC running the latest version of [STM32CubeProgrammer software](https://www.st.com/en/development-tools/stm32cubeprog.html)
-3. A _**good quality**_ USB (type C) cable
-4. The firmware files
+1. A PC running the latest version of [STM32CubeProgrammer software](https://www.st.com/en/development-tools/stm32cubeprog.html)
+1. A _**good quality**_ USB (type C) cable
+1. The firmware files
 
 The latest firmware can be downloaded on [UA3REO Dmitry's DropBox](https://www.dropbox.com/sh/jrs38c2iwtxk6c1/AACUw9yrOuv3P8LjwSxlcpqIa?dl=0).
 
@@ -48,14 +48,21 @@ Here is a demonstration of the firmware update procedure:
 ### STM32 firmware upload
 To upload a new version of the STM32 firmware:
 1. Backup you Settings and Calibration as explained in the [[Import/Export Settings page|Import-Export-Settings-and-Calibration]]
-2. Launch the STM32CubeProgrammer software 
-3. Open the firmware `.bin` file
-4. Set the connection mode to USB in the STM32CubeProgrammer software
-5. Connect your PC and the Wolf via the USB cable
-6. On your Wolf go to `Menu/DFU Mode/Run`
-7. Your Wolf will turn Off, press and hold the power button, **_DON'T RELEASE THE POWER BUTTON UNTIL THE END OF THE PROCEDURE_**
-8. On the STM32CubeProgrammer software  click on the Download button and wait for the procedure to complete, this should take a few secconds
-9. At the end you will get a confirmation message, click OK
-9. Click `Disconnect` on the STM32CubeProgrammer software
-10. You can now release the power button on you Wolf, it will restart and load the default configuration and calibration
-11. Restore your Settings and Calibration as explained in the [[Import/Export Settings page|Import-Export-Settings-and-Calibration]]
+1. Launch the STM32CubeProgrammer software 
+1. Open the firmware `.bin` file
+1. Set the connection mode to USB in the STM32CubeProgrammer software
+1. Connect your PC and the Wolf via the USB cable
+1. On your Wolf go to `Menu/DFU Mode/Run`
+1. Your Wolf will turn Off, press and hold the power button, **_DON'T RELEASE THE POWER BUTTON UNTIL THE END OF THE PROCEDURE_**
+1. On the STM32CubeProgrammer software  click on the Download button and wait for the procedure to complete, this should take a few secconds
+1. At the end you will get a confirmation message, click OK
+1. Click `Disconnect` on the STM32CubeProgrammer software
+1. You can now release the power button on you Wolf, it will restart and load the default configuration and calibration
+1. Restore your Settings and Calibration as explained in the [[Import/Export Settings page|Import-Export-Settings-and-Calibration]]
+
+### FPGA software update
+1. Copy you FPGA `.jic` file to a SD card
+1. Insert the SD card in your Wolf and power it on
+1. Go to `Menu/SD Card/File Manager`
+1. Browse to your `.jic` and select it using the FUNC 2 Knob/Button
+1. When prompted select `Flash FPGA Software`
