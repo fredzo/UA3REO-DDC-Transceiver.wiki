@@ -77,3 +77,4 @@ If something goes wrong during STM32 firmware update procedure, your Wolf might 
 If this happens, don't panic, there is a way to force it entering DFU mode and uploading the firmware again.
 
 To do so, you will need to open your Wolf and short the "BOOT 0" header on the main board:
+![wolf-dfu-mode](https://github.com/user-attachments/assets/f2080b19-d78c-4fee-ae66-ff1e2e78ac14)
