@@ -5,6 +5,10 @@ The Wolf firmware is separated in 2 files:
 * STM32: the software run by the main processor of the Wolf,
 * FPGA: the program for the [Field-programmable gate array](https://en.wikipedia.org/wiki/Field-programmable_gate_array) used by the Wolf.
 
+To update the STM32 firmware, you need to enter DFU mode. This can be done with `Menu/DFU Mode/Run` or by forcing DFU mode if you wolf fails to boot ([[see procedure bellow|Updating-Firmware#force-DFU-mode]]).
+
+FPGA program update is made using your Wolf's File Manager ([[see bellow|Updating-Firmware#fpga-software-update]]).
+
 ## Knowing the current firmware version
 To check the SM32 and FPGA version currently installed in your Wolf you need to go in `Menu/System Info`:
 
@@ -66,3 +70,10 @@ To upload a new version of the STM32 firmware:
 1. Go to `Menu/SD Card/File Manager`
 1. Browse to your `.jic` and select it using the FUNC 2 Knob/Button
 1. When prompted select `Flash FPGA Software`
+
+## Force DFU mode
+If something goes wrong during STM32 firmware update procedure, your Wolf might no longer be able to boot.
+
+If this happens, don't panic, there is a way to force it entering DFU mode and uploading the firmware again.
+
+To do so, you will need to open your Wolf and short the "BOOT 0" header on the main board:
