@@ -48,13 +48,14 @@ Here is a demonstration of the firmware update procedure:
 ### STM32 firmware upload
 To upload a new version of the STM32 firmware:
 1. Backup you Settings and Calibration as explained in the [[Import/Export Settings page|Import-Export-Settings-and-Calibration]]
-2. Launch the STM32CubeProgrammer software and open the firmware `.bin` file
-3. Set the connection mode to USB in the STM32CubeProgrammer software
-4. Connect your PC and the Wolf via the USB cable
-5. On your Wolf go to `Menu/DFU Mode/Run`
-6. Your Wolf will turn Off, press and hold the power button, **_DON'T RELEASE THE POWER BUTTON UNTIL THE END OF THE PROCEDURE_**
-7. On the STM32CubeProgrammer software  click on the Download button and wait for the procedure to complete, this should take a few secconds
-8. At the end you will get a confirmation message, click OK
+2. Launch the STM32CubeProgrammer software 
+3. Open the firmware `.bin` file
+4. Set the connection mode to USB in the STM32CubeProgrammer software
+5. Connect your PC and the Wolf via the USB cable
+6. On your Wolf go to `Menu/DFU Mode/Run`
+7. Your Wolf will turn Off, press and hold the power button, **_DON'T RELEASE THE POWER BUTTON UNTIL THE END OF THE PROCEDURE_**
+8. On the STM32CubeProgrammer software  click on the Download button and wait for the procedure to complete, this should take a few secconds
+9. At the end you will get a confirmation message, click OK
 9. Click `Disconnect` on the STM32CubeProgrammer software
 10. You can now release the power button on you Wolf, it will restart and load the default configuration and calibration
 11. Restore your Settings and Calibration as explained in the [[Import/Export Settings page|Import-Export-Settings-and-Calibration]]
