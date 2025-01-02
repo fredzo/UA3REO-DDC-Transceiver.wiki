@@ -3,4 +3,4 @@ This wiki is an attempt to centralize english information and documentation abou
 
 ## Getting started
 
-### [Updating Firmware](Updating Firmware) 
+### [Updating Firmware] 
