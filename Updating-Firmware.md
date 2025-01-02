@@ -2,8 +2,8 @@
 In the journey of getting started with your Wolf Transceiver, the first thing you might want to do is update the firmware.
 
 The Wolf firmware is separated in 2 files:
-* STM32: the software run by the main processor of the Wolf
-* FPGA: the program for the [Field-programmable gate array](https://en.wikipedia.org/wiki/Field-programmable_gate_array) used by the Wolf
+* STM32: the software run by the main processor of the Wolf,
+* FPGA: the program for the [Field-programmable gate array](https://en.wikipedia.org/wiki/Field-programmable_gate_array) used by the Wolf.
 
 ## Knowing the current firmware version
 To check the SM32 and FPGA version currently installed in your Wolf you need to go in `Menu/System Info`:
@@ -26,6 +26,35 @@ For example if you have a 7 inch Wolf with a RA8875/GT911 screen (like the Zasto
 The FPGA file is updated less frequently. At the time of writing this page, the latest FPGA version is 10.0.0.
 It can be downloaded in the `FPGA/Wolf/<version>` folder, file named `WOLF.jic`.
 
-## Firmware update procedure
+## Recommendations
+Once you have checked you current FPGA and STM32 version you will know if you need to update both or only the STM32 firmware.
 
+If you need to update both, always start with the STM32 file.
+
+Before updating the firmware, make sure backup your settings and calibration data on a SD card as explained in the [[Import/Export Settings page|Import-Export-Settings-and-Calibration]].
+
+The firmware update procedure required to keep the power button of your Wolf pressed for the whole time, while your are interacting with the STM32CubeProgrammer software. Make sure to be comfortably installed to that you can operate your PC with one and, and keep the power button pressed with the other.
+
+If you release the power button before the end of the procedure, you will brick your Wolf and have to open it to force it in DFU mode (see procedure bellow).
+
+Take the time to watch the full demonstration video and understand it before your start the update procedure.
+
+At the end of the upload procedure on the STM32CubeProgrammer software make sure to click to "Disconnect" **_before_** you release the powder button of your Wolf.
+
+## Firmware update procedure
+Here is a demonstration of the firmware update procedure:
 [![Firmware update procedure](http://img.youtube.com/vi/ZPKriEr_4VA/0.jpg)](http://www.youtube.com/watch?v=ZPKriEr_4VA "Firmware update procedure")
+
+### STM32 firmware upload
+To upload a new version of the STM32 firmware:
+1. Backup you Settings and Calibration as explained in the [[Import/Export Settings page|Import-Export-Settings-and-Calibration]]
+2. Launch the STM32CubeProgrammer software and open the firmware `.bin` file
+3. Set the connection mode to USB in the STM32CubeProgrammer software
+4. Connect your PC and the Wolf via the USB cable
+5. On your Wolf go to `Menu/DFU Mode/Run`
+6. Your Wolf will turn Off, press and hold the power button, **_DON'T RELEASE THE POWER BUTTON UNTIL THE END OF THE PROCEDURE_**
+7. On the STM32CubeProgrammer software  click on the Download button and wait for the procedure to complete, this should take a few secconds
+8. At the end you will get a confirmation message, click OK
+9. Click `Disconnect` on the STM32CubeProgrammer software
+10. You can now release the power button on you Wolf, it will restart and load the default configuration and calibration
+11. Restore your Settings and Calibration as explained in the [[Import/Export Settings page|Import-Export-Settings-and-Calibration]]
