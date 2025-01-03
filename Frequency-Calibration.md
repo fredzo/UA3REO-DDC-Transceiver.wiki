@@ -46,6 +46,13 @@ You'll now need to adjust the `VCXO Correction` value to align the frequencies:
 * _**Increase**_ the `VCXO Correction` value to move the reference signal on the waterfall to the _**right**_,
 * _**Decrease**_ the `VCXO Correction` value to move the reference signal on the waterfall to the _**left**_.
 
+Once the `VCXO Correction` value adjusted, you can use the `F8` key to exit calibration menu and go back to waterfall display.
 
+After a few adjustment attempts, you should get something like this:
+
+
+Your done, your Wolf frequency is now calibrated !
+
+Keep in mind that the next time you will power on your Wolf in a cold state, it might be a few tens of Hertz off. That's perfectly normal, it will adjust over time while warming up (it can take up to 20 minutes...).
 
 
