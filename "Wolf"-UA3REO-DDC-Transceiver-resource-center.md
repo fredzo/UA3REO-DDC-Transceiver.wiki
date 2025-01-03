@@ -10,7 +10,7 @@ See [[Updating Firmware]] page for a detailed procedure on how to upload a new f
 ### Calibration
 When first receiving or assembling your Wolf, it will need calibration to operate properly.
 
-There are several calibrations to be made:
+There are several calibrations to make:
 * [[S Meter Calibration]]
 * [[Frequency Calibration]]
 * [[SWR Meter Calibration]]
