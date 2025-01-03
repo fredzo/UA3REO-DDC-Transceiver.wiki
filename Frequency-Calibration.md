@@ -15,7 +15,7 @@ For that reason, it is recommended to let your Wolf warm up until the Mother-Boa
 ## Calibration frequency
 The same TCXO frequency is used as a reference for all bands. 
 
-For that reason, it's recommended to calibrate your transceiver on higher frequencies, where the frequency multiplier is higher, and where compensation modification will have greater effect.
+For that reason, it's recommended to calibrate your transceiver on higher frequencies, where the frequency multiplier is bigger, and where compensation modification will have greater effect.
 
 We can for example use the 2m band and work at 145 Mhz.
 
@@ -28,8 +28,23 @@ The parameter `VCXO Correction` can be fond in `Menu/Calibration/Hardware/(page 
 
 ![image](https://github.com/user-attachments/assets/52e48326-ae4b-4958-b8cd-afbc80bf5de4)
 
-First set your Wolf to listen the 145 Mhz frequency and use the `FFT-` button of your bottom menu bar (by default it should be on the 3rd page) to zoom in your waterfall display to the max.
+First set your Wolf to listen the 145 Mhz frequency and use the `FFT-` button of your bottom menu bar (by default it should be on the 3rd page) to zoom in your waterfall display to the max:
 
+![image](https://github.com/user-attachments/assets/c99f6d55-2ee9-4a4b-bced-7f7bafa6e83f)
+
+Make sure your Wolf mode is set to NFM.
+
+Set your reference transceiver to 145 Mhz and push the PTT.
+
+You should see something like that on your Wolf's screen:
+
+![image](https://github.com/user-attachments/assets/2e24d4ce-3dca-4a3b-b1f3-b47c94ee3df1)
+
+As you can see, the Wolf's frequency is about 400 Hz higher than the reference transceiver's frequency.
+
+You'll now need to adjust the `VCXO Correction` value to align the frequencies:
+* _**Increase **_the `VCXO Correction` value to move the reference signal on the waterfall to the _**right**_,
+* _**Decrease **_the `VCXO Correction` value to move the reference signal on the waterfall to the _**left**_.
 
 
 
