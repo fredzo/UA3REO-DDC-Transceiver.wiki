@@ -13,6 +13,13 @@ There are two different scales, one for HF and another for VHF/UHF:
 
 ![image](https://github.com/user-attachments/assets/234f44c2-00d9-4459-b228-8cd4d749a490)
 
+## Reference signal with [[Tiny SA|https://www.tinysa.org/wiki/]]
+To calibrate a S Meter we need a reference signal. [[Tiny SA|https://www.tinysa.org/wiki/] is a perfect tool for that with it's [[signal generator feature|https://tinysa.org/wiki/pmwiki.php?n=TinySA4.SignalGenerator]].
+
+Using the `Low Output` of the Tiny SA or Tiny SA Ultra, we can generate a sine wave of the desired frequency and set it's amplitude directly in dBm:
+
+![image](https://github.com/user-attachments/assets/312892ef-1c31-42a9-b838-3300237fd1aa)
+
 ## Wolf S Meter calibration
 The S Meter of the Wolf can be adjusted per band in the `Menu\Calibration\RX` menu (check [[here|FAQ#i-cant-find-the-calibration-menu-where-is-it-]] if you can't find the `Calibration` menu):
 
@@ -33,8 +40,18 @@ Here are the available bands:
 
 You will have to calibrate the S Meter for all the bands that you are using.
 
-## Reference signal with [[Tiny SA|https://www.tinysa.org/wiki/]
-To calibrate the S Meter of your Wolf, you will need a reference signal. [[Tiny SA|https://www.tinysa.org/wiki/] is a perfect tool for that with it's [[signal generator feature|https://tinysa.org/wiki/pmwiki.php?n=TinySA4.SignalGenerator]].
+## Calibration procedure
+To calibrate the S Meter of each band we will:
+1. Feed the `Low Output` if the Tiny SA to the appropriate antenna input of the Wolf
+1. Set the Tiny SA in Signal Generator mode
+1. Set the Tiny SA frequency in the middle of the band we want to calibrate
+1. Set the Tiny SA level to -53 dBm
+1. Set the Tiny SA `Low Output` to `ON`
+1. Set the Wolf frequency to the same value and the mode to AM (for all bands)
+1. Adjust the `S METER` value for the band to calibrate in the calibration menu so that the S value is S9+20dB for HF or S9+40dB for VHF
+
+
+1. 
 
 
 
