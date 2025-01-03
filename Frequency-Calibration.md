@@ -50,6 +50,7 @@ Once the `VCXO Correction` value adjusted, you can use the `F8` key to exit cali
 
 After a few adjustment attempts, you should get something like this:
 
+![image](https://github.com/user-attachments/assets/a357574c-ec3c-46d0-b468-9a706691e5ba)
 
 Your done, your Wolf frequency is now calibrated !
 
