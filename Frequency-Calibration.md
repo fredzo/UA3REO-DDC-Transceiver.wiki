@@ -22,9 +22,15 @@ We can for example use the 2m band and work at 145 Mhz.
 For calibration, we will need a reference, so we'll use a trusted transceiver to transmit on 145 Mhz and check the signal on the Wolf.
 
 ## Calibration procedure
-It's now time to adjust your Wolf's `VCXO Correction`.
+It's now time to adjust your Wolf's `VCXO Correction`!
 
 The parameter `VCXO Correction` can be fond in `Menu/Calibration/Hardware/(page 3)/VCXO Correction` (check [[here|FAQ#i-cant-find-the-calibration-menu-where-is-it-]] if you can't find the `Calibration` menu):
+
+![image](https://github.com/user-attachments/assets/52e48326-ae4b-4958-b8cd-afbc80bf5de4)
+
+First set your Wolf to listen the 145 Mhz frequency and use the `FFT-` button of your bottom menu bar (by default it should be on the 3rd page) to zoom in your waterfall display to the max.
+
+
 
 
 
