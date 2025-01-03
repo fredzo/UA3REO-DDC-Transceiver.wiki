@@ -42,16 +42,16 @@ You will have to calibrate the S Meter for all the bands that you are using.
 
 ## Calibration procedure
 To calibrate the S Meter of each band we will:
-1. Feed the `Low Output` if the Tiny SA to the appropriate antenna input of the Wolf
-1. Set the Tiny SA in Signal Generator mode
-1. Set the Tiny SA frequency in the middle of the band we want to calibrate
-1. Set the Tiny SA level to -53 dBm
-1. Set the Tiny SA `Low Output` to `ON`
-1. Set the Wolf frequency to the same value and the mode to AM (for all bands)
-1. Adjust the `S METER` value for the band to calibrate in the calibration menu so that the S value is S9+20dB for HF or S9+40dB for VHF
+1. Feed the `Low Output` if the Tiny SA to the appropriate antenna input of the Wolf,
+1. Set the Tiny SA in Signal Generator mode,
+1. Set the Tiny SA frequency in the middle of the band we want to calibrate,
+1. Set the Tiny SA level to -53 dBm,
+1. Set the Tiny SA `Low Output` to `ON`,
+1. Set the Wolf frequency to the same value and the **mode to AM** (for all bands),
+1. Adjust the `S METER` value for the band to calibrate in the calibration menu so that the S value is **S9+20dB for HF** or **S9+40dB for VHF**.
 
+Here is an example for LHF band:
 
-1. 
 
 
 
