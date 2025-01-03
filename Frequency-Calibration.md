@@ -43,8 +43,8 @@ You should see something like that on your Wolf's screen:
 As you can see, the Wolf's frequency is about 400 Hz higher than the reference transceiver's frequency.
 
 You'll now need to adjust the `VCXO Correction` value to align the frequencies:
-* _**Increase **_ the `VCXO Correction` value to move the reference signal on the waterfall to the _**right**_,
-* _**Decrease **_ the `VCXO Correction` value to move the reference signal on the waterfall to the _**left**_.
+* _**Increase**_ the `VCXO Correction` value to move the reference signal on the waterfall to the _**right**_,
+* _**Decrease**_ the `VCXO Correction` value to move the reference signal on the waterfall to the _**left**_.
 
 
 
