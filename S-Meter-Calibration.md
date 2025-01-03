@@ -2,6 +2,16 @@
 
 Once you have [[calibrated the frequency|Frequency-Calibration]] of your Wolf, you might want to adjust the S Meter so that the displayed signal level reflects the actual signal strength.
 
+## About S Meter
+According to [[Wikipedia|https://en.wikipedia.org/wiki/S_meter]], an S meter (signal strength meter) is an indicator often provided on [communications receivers](https://en.wikipedia.org/wiki/Communications_receiver), such as [amateur radio](https://en.wikipedia.org/wiki/Amateur_radio) or [shortwave](https://en.wikipedia.org/wiki/Shortwave) broadcast receivers. The scale markings are derived from a system of reporting signal strength from S1 to S9 as part of the [R-S-T system](https://en.wikipedia.org/wiki/R-S-T_system). The term S unit refers to the amount of signal strength required to move an S meter indication from one marking to the next.
+
+![image](https://github.com/user-attachments/assets/e6f4065d-c8fc-4938-a9ff-33a239f0e2a9)
+
+S Meter values correspond to the signal RMS amplitude in a 50 Ohm load expressed in micro-volts or dBm:
+
+![image](https://github.com/user-attachments/assets/234f44c2-00d9-4459-b228-8cd4d749a490)
+
+
 S Meter can be adjusted per band in the `Menu\Calibration\RX` menu:
 
 ![image](https://github.com/user-attachments/assets/940220bc-c559-4c4e-8e1c-9160e2c1e995)
