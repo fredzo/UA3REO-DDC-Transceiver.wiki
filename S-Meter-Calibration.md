@@ -7,12 +7,14 @@ According to [[Wikipedia|https://en.wikipedia.org/wiki/S_meter]], an S meter (si
 
 ![image](https://github.com/user-attachments/assets/e6f4065d-c8fc-4938-a9ff-33a239f0e2a9)
 
-S Meter values correspond to the signal RMS amplitude in a 50 Ohm load expressed in micro-volts or dBm:
+S Meter values correspond to the signal RMS amplitude in a 50 Ohm load expressed in micro-volts or dBm.
+
+There are two different scales, one for HF and another for VHF/UHF:
 
 ![image](https://github.com/user-attachments/assets/234f44c2-00d9-4459-b228-8cd4d749a490)
 
-
-S Meter can be adjusted per band in the `Menu\Calibration\RX` menu:
+## Wolf S Meter calibration
+The S Meter of the Wolf can be adjusted per band in the `Menu\Calibration\RX` menu (check [[here|FAQ#i-cant-find-the-calibration-menu-where-is-it-]] if you can't find the `Calibration` menu):
 
 ![image](https://github.com/user-attachments/assets/940220bc-c559-4c4e-8e1c-9160e2c1e995)
 
@@ -28,3 +30,12 @@ Here are the available bands:
 * `S METER 6CM`: 6cm,
 * `S METER 3CM`: 3cm,
 * `S METER 1_2CM`: 1.2cm.
+
+You will have to calibrate the S Meter for all the bands that you are using.
+
+## Reference signal with [[Tiny SA|https://www.tinysa.org/wiki/]
+To calibrate the S Meter of your Wolf, you will need a reference signal. [[Tiny SA|https://www.tinysa.org/wiki/] is a perfect tool for that with it's [[signal generator feature|https://tinysa.org/wiki/pmwiki.php?n=TinySA4.SignalGenerator]].
+
+
+
+
