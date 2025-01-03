@@ -9,10 +9,22 @@ Your Wolf uses a 12.888 Mhz TCXO based on a CTS 581 chip.
 Even though `TC` stands for `Temperature Compensated` your Wolf's frequency might slightly change when warming up.
 
 For that reason, it is recommended to let your Wolf warm up until the Mother-Board temperature displayed on the screen is stable:
+
 ![image](https://github.com/user-attachments/assets/0d8350f3-0146-4f9c-b98e-1fe34c2ea351)
 
 ## Calibration frequency
 The same TCXO frequency is used as a reference for all bands. 
-For that reason, it's recommended to calibrate your transceiver on higher frequencies, where frequency multiplier is higher, and where compensation modification will have greater effect.
 
-For calibration, you will need a reference
+For that reason, it's recommended to calibrate your transceiver on higher frequencies, where the frequency multiplier is higher, and where compensation modification will have greater effect.
+
+We can for example use the 2m band and work at 145 Mhz.
+
+For calibration, we will need a reference, so we'll use a trusted transceiver to transmit on 145 Mhz and check the signal on the Wolf.
+
+## Calibration procedure
+It's now time to adjust your Wolf's `VCXO Correction`.
+
+The parameter `VCXO Correction` can be fond in `Menu/Calibration/Hardware/(page 3)/VCXO Correction` (check [[here|FAQ#i-cant-find-the-calibration-menu-where-is-it-]] if you can't find the `Calibration` menu):
+
+
+
