@@ -1,0 +1,20 @@
+# S Meter Calibration
+
+Once you have [[calibrated the frequency|Frequency-Calibration]] of your Wolf, you might want to adjust the S Meter so that the displayed signal level reflects the actual signal strength.
+
+S Meter can be adjusted per band in the `Menu\Calibration\RX` menu:
+
+![image](https://github.com/user-attachments/assets/940220bc-c559-4c4e-8e1c-9160e2c1e995)
+
+Here are the available bands:
+* `S METER LHF`: 160m / 80m,
+* `S METER MHF`: 40m / 30m / 20m / 17m,
+* `S METER HHF`: 15m / 12mm / 10m,
+* `S METER 6M`: 6m,
+* `S METER 2M`: 2m,
+* `S METER 1.25M`: 1.25m,
+* `S METER 70CM`: 70cm,
+* `S METER 23CM`: 23cm,
+* `S METER 6CM`: 6cm,
+* `S METER 3CM`: 3cm,
+* `S METER 1_2CM`: 1.2cm.
