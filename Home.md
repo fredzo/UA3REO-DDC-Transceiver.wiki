@@ -12,8 +12,8 @@ When first receiving or assembling your Wolf, it will need calibration to operat
 
 There are several calibrations to make:
 * [[Frequency Calibration]]
-* [[S Meter Calibration]]
 * [[SWR Meter Calibration]]
+* [[S Meter Calibration]]
 * [[Power Calibration]]
 
 ### [[FAQ]]
