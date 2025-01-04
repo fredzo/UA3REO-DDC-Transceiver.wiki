@@ -3,7 +3,7 @@ This wiki is an attempt to centralize english information and documentation abou
 
 ## Getting started
 
-### [[Updating Firmware]]
+### Updating Firmware
 In the journey of getting started with your Wolf Transceiver, the first thing you might want to do is update the firmware.
 See [[Updating Firmware]] page for a detailed procedure on how to upload a new firmware version on your Wolf.
 
@@ -18,8 +18,14 @@ There are several calibrations to make:
 
 ## Documentation
 Some PDF english documentation is available for the Wolf:
-* [[User Manual provided by Zastone Technology (Chinese manufacturer)|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/251c60daf18ac148882673f720d64207eb4a12cc/Stuff/Manuals/ZT7500-7PIZ-2127AA-E01A-20240622.pdf]]
-* [[Automatic translation of Russian old (firmware v5.0.0) Operating Instructions|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/c3feee7afdc735ee2e0ee80378fedaa595722b62/Stuff/Manuals/English-TRX_Wolf_7''_compressed.ru.en.pdf]]
+* [User Manual provided by Zastone Technology (Chinese manufacturer)](https://github.com/fredzo/UA3REO-DDC-Transceiver/blob/main/Stuff/Manuals/ZT7500-7PIZ-2127AA-E01A-20240622.pdf)
+* [Automatic translation of Russian old (firmware v5.0.0) Operating Instructions](https://github.com/fredzo/UA3REO-DDC-Transceiver/blob/main/Stuff/Manuals/English-TRX_Wolf_7''_compressed.ru.en.pdf)
 
-## [[FAQ]]
+## Schematics
+Schematics for the are available on the [[Githup Repository|https://github.com/fredzo/UA3REO-DDC-Transceiver/tree/main/Schematic/Wolf/Scheme]], for example:
+* [MotherBoard](https://github.com/fredzo/UA3REO-DDC-Transceiver/blob/main/Schematic/Wolf/Scheme/SCHEMATIC-MOTHERBOARD-rev34.pdf)
+* [Front Unit](https://github.com/fredzo/UA3REO-DDC-Transceiver/blob/main/Schematic/Wolf/Scheme/SCHEMATIC-FONT-UNIT-7-rev6.pdf)
+* [RF Unit](https://github.com/fredzo/UA3REO-DDC-Transceiver/blob/main/Schematic/Wolf/Scheme/SCHEMATIC-RF-UNIT-BIG-RU4PN-rev5.5.pdf)
+
+## FAQ
 Please visit the [[FAQ page|FAQ]] for more answers.
