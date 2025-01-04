@@ -18,7 +18,7 @@ There are several calibrations to make:
 
 ## Documentation
 Some PDF english documentation is available for the Wolf:
-* [[User Manual provided by Zastone Technology (Chinese manufacturer)||https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/c3feee7afdc735ee2e0ee80378fedaa595722b62/Stuff/Manuals/ZT7500 中性英文说明书（7PIZ-2127AA-E01A）20240622.pdf]]
+* [[User Manual provided by Zastone Technology (Chinese manufacturer)|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/251c60daf18ac148882673f720d64207eb4a12cc/Stuff/Manuals/ZT7500-7PIZ-2127AA-E01A-20240622.pdf]]
 * [[Automatic translation of Russian old (firmware v5.0.0) Operating Instructions|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/c3feee7afdc735ee2e0ee80378fedaa595722b62/Stuff/Manuals/English-TRX_Wolf_7''_compressed.ru.en.pdf]]
 
 ## [[FAQ]]
