@@ -30,7 +30,7 @@ Schematics for the are available on the [[Githup Repository|https://github.com/f
 * [Front Unit](https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/251c60daf18ac148882673f720d64207eb4a12cc/Schematic/Wolf/Scheme/SCHEMATIC-FONT-UNIT-7-rev6.pdf)
 * [RF Unit](https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/251c60daf18ac148882673f720d64207eb4a12cc/Schematic/Wolf/Scheme/SCHEMATIC-RF-UNIT-BIG-RU4PN-rev5.5.pdf)
 
-There is also a [[page dedicated to the 100W RF board, aka RU4PN (automatic translation from Russian)|https://allqso-ru.translate.goog/articles/?idtext=16&fbclid=IwY2xjawHPdcxleHRuA2FlbQIxMQABHc3qT34CF65uKNX3HRc9JiMF9qTGr_DZnWL17CYipXxMPdjlWmYCL88e3g_aem_NCt727mRcCXAIfQbN9_SNg&_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp]]
+There is also a [[page dedicated to the 100W RF board, aka RU4PN (automatic translation from Russian)|https://allqso-ru.translate.goog/articles/?idtext=16&fbclid=IwY2xjawHPdcxleHRuA2FlbQIxMQABHc3qT34CF65uKNX3HRc9JiMF9qTGr_DZnWL17CYipXxMPdjlWmYCL88e3g_aem_NCt727mRcCXAIfQbN9_SNg&_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp]].
 
 Other schematics have been provided by Recent (Quanzhou Risen Electronics Co. Ltd.) Chinese manufacturer:
 * [[RS-998-RF Board 1|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/c7583a30975cbbfae00c633dcd9d7a70b3fdf40d/Schematic/Wolf/Scheme/RS-998-RF-Board-BM1.pdf]]
