@@ -40,7 +40,7 @@ Other schematics have been provided by Recent (Quanzhou Risen Electronics Co. Lt
 ## Videos
 Here are some useful videos to learn more about the Wolf.
 English:
-* [![Power calibration (by N4GW de Mike Christiansen)](http://img.youtube.com/vi/6aavYDElB5k/0.jpg)](http://www.youtube.com/watch?v=6aavYDElB5k "Power calibration")
+* [Power calibration (by N4GW de Mike Christiansen)](http://www.youtube.com/watch?v=6aavYDElB5k)
 
 French:
 
