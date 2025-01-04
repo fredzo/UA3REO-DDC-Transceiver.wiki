@@ -28,7 +28,7 @@ The S Meter of the Wolf can be adjusted per band in the `Menu\Calibration\RX` me
 Here are the available bands:
 * `S METER LHF`: 160m / 80m,
 * `S METER MHF`: 40m / 30m / 20m / 17m,
-* `S METER HHF`: 15m / 12mm / 10m,
+* `S METER HHF`: 15m / 12m / 10m,
 * `S METER 6M`: 6m,
 * `S METER 2M`: 2m,
 * `S METER 1.25M`: 1.25m,
