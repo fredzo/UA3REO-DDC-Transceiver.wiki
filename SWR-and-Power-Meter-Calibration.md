@@ -19,11 +19,11 @@ The SWR/Power Meter of the Wolf can be adjusted per band in the `Menu\Calibratio
 ![image](https://github.com/user-attachments/assets/ce77efe9-70be-4788-a7db-8ef1294d3fd2)
 
 Here are the available bands:
-* `S METER LHF`: 160m / 80m,
-* `S METER MHF`: 40m / 30m / 20m / 17m,
-* `S METER HHF`: 15m / 12m / 10m,
-* `S METER 6M`: 6m,
-* `S METER 2M`: 2m.
+* `LHF`: 160m / 80m,
+* `MHF`: 40m / 30m / 20m / 17m,
+* `HHF`: 15m / 12m / 10m,
+* `6M`: 6m,
+* `2M`: 2m.
 
 For each band:
 * use `SWR FWD RATE` to calibrate the Power meter,
