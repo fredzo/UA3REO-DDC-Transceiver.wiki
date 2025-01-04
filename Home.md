@@ -43,6 +43,7 @@ English:
 * [Power calibration (by N4GW de Mike Christiansen)](http://www.youtube.com/watch?v=6aavYDElB5k)
 
 French:
+* [Series of videos from Maxime - F4JJB about the Zastone 7500|https://www.youtube.com/@f4jjb/search?query=zt7500]
 
 
 ## FAQ
