@@ -16,5 +16,10 @@ There are several calibrations to make:
 * [[S Meter Calibration]]
 * [[Power Calibration]]
 
-### [[FAQ]]
+## Documentation
+Some PDF english documentations are available for the Wolf:
+* [[User Manual provided by Zastone Technology (Chinese manufacturer)||blob:https://github.com/d69a7a00-0450-43ca-9c63-3f9e9db49c9b]]
+* [[Automatic translation of Russian old (firmware v5.0.0) Operating Instructions|blob:https://github.com/f8d8c6d3-908c-42a1-90ed-dff23483fedb]]
+
+## [[FAQ]]
 Please visit the [[FAQ page|FAQ]] for more answers.
