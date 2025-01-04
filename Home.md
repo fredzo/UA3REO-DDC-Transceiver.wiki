@@ -37,6 +37,13 @@ Other schematics have been provided by Recent (Quanzhou Risen Electronics Co. Lt
 * [[RS-998-RF Board 2|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/c7583a30975cbbfae00c633dcd9d7a70b3fdf40d/Schematic/Wolf/Scheme/RS-998-RF-Board-BM2.pdf]]
 * [[RS-998-RF Board 3|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/c7583a30975cbbfae00c633dcd9d7a70b3fdf40d/Schematic/Wolf/Scheme/RS-998-RF-Board-BM3.pdf]]
 
+## Videos
+Here are some useful videos to learn more about the Wolf.
+English:
+* [![Power calibration (by N4GW de Mike Christiansen)](http://img.youtube.com/vi/6aavYDElB5k/0.jpg)](http://www.youtube.com/watch?v=6aavYDElB5k "Power calibration")
+
+French:
+
 
 ## FAQ
 Please visit the [[FAQ page|FAQ]] for more answers.
