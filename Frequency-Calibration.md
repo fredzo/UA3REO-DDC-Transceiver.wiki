@@ -52,7 +52,7 @@ After a few adjustment attempts, you should get something like this:
 
 ![image](https://github.com/user-attachments/assets/a357574c-ec3c-46d0-b468-9a706691e5ba)
 
-Your done, your Wolf frequency is now calibrated !
+Your done, your Wolf's frequency is now calibrated !
 
 Keep in mind that the next time you will power on your Wolf in a cold state, it might be a few tens of Hertz off. That's perfectly normal, it will adjust over time while warming up (it can take up to 20 minutes...).
 
