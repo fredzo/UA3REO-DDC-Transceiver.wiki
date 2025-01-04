@@ -18,7 +18,7 @@ There are several calibrations to make:
 
 ## Documentation
 Some PDF english documentation is available for the Wolf:
-* [[User Manual provided by Zastone Technology (Chinese manufacturer)|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/251c60daf18ac148882673f720d64207eb4a12cc/Stuff/Manuals/ZT7500-7PIZ-2127AA-E01A-20240622.pdf]]
+* [[User Manual provided a Chinese manufacturer|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/251c60daf18ac148882673f720d64207eb4a12cc/Stuff/Manuals/ZT7500-7PIZ-2127AA-E01A-20240622.pdf]]
 * [[Automatic translation of Russian old (firmware v5.0.0) Operating Instructions|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/c3feee7afdc735ee2e0ee80378fedaa595722b62/Stuff/Manuals/English-TRX_Wolf_7''_compressed.ru.en.pdf]]
 
 ## Schematics
@@ -26,6 +26,12 @@ Schematics for the are available on the [[Githup Repository|https://github.com/f
 * [MotherBoard](https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/251c60daf18ac148882673f720d64207eb4a12cc/Schematic/Wolf/Scheme/SCHEMATIC-MOTHERBOARD-rev34.pdf)
 * [Front Unit](https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/251c60daf18ac148882673f720d64207eb4a12cc/Schematic/Wolf/Scheme/SCHEMATIC-FONT-UNIT-7-rev6.pdf)
 * [RF Unit](https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/251c60daf18ac148882673f720d64207eb4a12cc/Schematic/Wolf/Scheme/SCHEMATIC-RF-UNIT-BIG-RU4PN-rev5.5.pdf)
+
+Other schematics have been provided by Recent (Quanzhou Risen Electronics Co. Ltd.) Chinese manufacturer:
+* [[RS-998-RF Board 1|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/c7583a30975cbbfae00c633dcd9d7a70b3fdf40d/Schematic/Wolf/Scheme/RS-998-RF-Board-BM1.pdf]]
+* [[RS-998-RF Board 2|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/c7583a30975cbbfae00c633dcd9d7a70b3fdf40d/Schematic/Wolf/Scheme/RS-998-RF-Board-BM2.pdf]]
+* [[RS-998-RF Board 3|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/c7583a30975cbbfae00c633dcd9d7a70b3fdf40d/Schematic/Wolf/Scheme/RS-998-RF-Board-BM3.pdf]]
+
 
 ## FAQ
 Please visit the [[FAQ page|FAQ]] for more answers.
