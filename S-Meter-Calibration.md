@@ -50,7 +50,29 @@ To calibrate the S Meter of each band we will:
 1. Set the Wolf frequency to the same value and the **mode to AM** (for all bands),
 1. Adjust the `S METER` value for the band to calibrate in the calibration menu so that the S value is **S9+20dB for HF** or **S9+40dB for VHF**.
 
-Here is an example for LHF band:
+Here are some examples:
+
+* LHF band:
+
+![image](https://github.com/user-attachments/assets/44b01c11-98a6-443a-afa5-d56c1644fe47)
+
+![image](https://github.com/user-attachments/assets/cf6c2063-d42c-4fcb-b550-4d647db7c65e)
+
+* HHF band:
+
+![image](https://github.com/user-attachments/assets/6cd3f690-1e62-4f52-9178-9c164b605569)
+
+![image](https://github.com/user-attachments/assets/f7d0dabf-f035-4db8-92de-ebb97d48b071)
+
+
+* 2m band:
+![image](https://github.com/user-attachments/assets/40bc396d-34e2-4555-96da-18affac55a1e)
+
+![image](https://github.com/user-attachments/assets/71182b2a-282a-4598-9539-02bd22a90dda)
+
+
+
+
 
 
 
