@@ -16,6 +16,9 @@ There are several calibrations to make:
 * [[S Meter Calibration]]
 * [[Power Calibration]]
 
+## Features
+A list of Wolf Transceiver features is available on the [[Github Readme|https://github.com/fredzo/UA3REO-DDC-Transceiver?tab=readme-ov-file#principle-of-operation]].
+
 ## Documentation
 Some PDF english documentation is available for the Wolf:
 * [[User Manual provided a Chinese manufacturer|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/251c60daf18ac148882673f720d64207eb4a12cc/Stuff/Manuals/ZT7500-7PIZ-2127AA-E01A-20240622.pdf]]
