@@ -61,6 +61,12 @@ Here is a [calibration demonstration video from N4GW de Mike Christiansen](http:
 
 ### Examples
 Here are some examples:
+* 2m:
+
+![image](https://github.com/user-attachments/assets/afca09e6-16d9-41f5-9b06-387e2b51b087)
+
+![image](https://github.com/user-attachments/assets/43f0d966-f28d-400d-92d1-721b9ead9f9b)
+
 * 12m:
 
 ![image](https://github.com/user-attachments/assets/9c143947-9b8f-4485-9876-9a086fd8199f)
