@@ -110,4 +110,4 @@ Here are some examples:
 
 ![image](https://github.com/user-attachments/assets/9c4fdfbe-13ff-4331-82c9-867bee990b3d)
 
-![image](https://github.com/user-attachments/assets/ea17909b-9853-4903-8e5a-5b4616c5e331)
+![image](https://github.com/user-attachments/assets/791fa0a8-1874-4d25-acff-cd597c282fed)
