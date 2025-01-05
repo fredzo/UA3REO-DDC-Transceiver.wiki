@@ -36,8 +36,9 @@ To calibrate the SWR/Power meter of each band we will:
 1. Connect the output of the Wolf to the TX input of the reference SWR meter,
 1. Connect the antenna to the ANT output of the reference SWR meter,
 1. Find a frequency where your antenna as a SWR value around 1.5 (set the Wolf power to 10% to search for that frequency without damaging the PA),
-1. Set the Wolf power to 100% and press the PTT button,
+1. Set the Wolf power to 100%,
 1. Set the Wolf mode to `NFM`,
+1. Press the PTT button,
 1. Adjust the `SWR FWD RATE` (for Power) and `SWR BWD RATE` (for SWR) values so that the Power and SWR values displayed on the Wolf match the ones from the reference SWR meter.
 
 Here are some examples:
