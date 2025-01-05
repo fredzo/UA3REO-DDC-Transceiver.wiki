@@ -87,13 +87,27 @@ Here are some examples:
 
 ![image](https://github.com/user-attachments/assets/90f0c5be-4f01-4cd3-b095-beb5fb21e3cd)
 
-* 30m :
+* 30m:
 
 ![image](https://github.com/user-attachments/assets/7b1ff77c-8060-4981-8622-e31d22525f73)
 
 ![image](https://github.com/user-attachments/assets/051992f3-d67f-4bb8-831a-4d1b9490443e)
 
 
+* 40m:
 
+![image](https://github.com/user-attachments/assets/f45b736d-653a-44f6-945b-1ae58db9dfde)
 
+![image](https://github.com/user-attachments/assets/330e1035-15ce-4b9a-9122-d301f35cb90f)
 
+* 80m:
+
+![image](https://github.com/user-attachments/assets/9c1661db-e243-43c2-a801-5911fd983993)
+
+![image](https://github.com/user-attachments/assets/eb2d797c-1c5a-4d00-b940-b2301fbd4232)
+
+* 160m:
+
+![image](https://github.com/user-attachments/assets/9c4fdfbe-13ff-4331-82c9-867bee990b3d)
+
+![image](https://github.com/user-attachments/assets/ea399fd6-6f82-4807-a61a-28a81c9d5872)
