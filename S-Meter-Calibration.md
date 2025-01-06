@@ -48,6 +48,7 @@ To calibrate the S Meter of each band we will:
 1. Set the Tiny SA level to -53 dBm,
 1. Set the Tiny SA `Low Output` to `ON`,
 1. Set the Wolf frequency to the same value and the **mode to AM** (for all bands),
+1. Disable LNA on the Wolf (`PRE` button off)
 1. Adjust the `S METER` value for the band to calibrate in the calibration menu so that the S value is **S9+20dB for HF** or **S9+40dB for VHF**.
 
 Here are some examples:
