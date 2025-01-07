@@ -49,6 +49,8 @@ At the end of the upload procedure on the STM32CubeProgrammer software make sure
 Here is a demonstration of the firmware update procedure:
 [![Firmware update procedure](http://img.youtube.com/vi/ZPKriEr_4VA/0.jpg)](http://www.youtube.com/watch?v=ZPKriEr_4VA "Firmware update procedure")
 
+And here is [[a PDF firmware update procedure written by Pete Pete WK8S|https://raw.githubusercontent.com/fredzo/UA3REO-DDC-Transceiver/db8fa0b5737e725b4669c6e7906d8f07c4dcf113/Stuff/Manuals/Wolf%20STM32%20Firmware%20loading%20PDF.pdf]].
+
 ### STM32 firmware upload
 To upload a new version of the STM32 firmware:
 1. Backup you Settings and Calibration as explained in the [[Import/Export Settings page|Import-Export-Settings-and-Calibration]]
